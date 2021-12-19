@@ -1,6 +1,8 @@
 # Usage
 
-# Code
+FFmpeg is used to record and play back audio. Currently MP3 is being used but OGG and OPUS are being considered.
+
+# Commands
 ## Record
 ### Darwin (OS X)
 `
@@ -22,7 +24,7 @@ ffmpeg -hide_banner -nostats -loglevel error -f dshow -i audio=<input_device> -y
 ffplay -hide_banner -nodisp -nostats -autoexit -ss <time_secs> <input_file>
 `
 
-## Devices
+## List Devices
 ### Darwin (OS X)
 `
 ffmpeg -hide_banner -nostats -f avfoundation -list_devices true -i ""
