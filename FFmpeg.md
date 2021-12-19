@@ -41,3 +41,25 @@ ffmpeg -hide_banner -nostats -f dshow -list_devices true -i dummy
 `
 
 # Links
+### Compile
+* https://trac.ffmpeg.org/wiki/CompilationGuide
+* https://github.com/nwjs/nw.js/issues/4595
+
+### Configure
+* https://github.com/FFmpeg/FFmpeg/blob/master/configure
+* https://stackoverflow.com/questions/8403229/ffmpeg-api-compiling-with-specific-formats
+
+### Linux
+* https://github.com/markus-perl/ffmpeg-build-script
+#### Arch
+* https://web.archive.org/web/20140107072548/http://superninjaburger.com/wordpress/?p=97
+#### Raspberry Pi
+* https://forums.raspberrypi.com/viewtopic.php?t=53936
+
+### Windows
+* https://github.com/rdp/ffmpeg-windows-build-helpers
+* https://superuser.com/questions/1425350/how-to-compile-the-best-version-of-ffmpeg-for-windows
+
+### Errors
+* https://askubuntu.com/questions/713624/how-do-i-get-rid-of-ffmpeg-warning-library-configuration-mismatch-message
+* https://superuser.com/questions/1273204/ffmpeg-library-configuration-mismatch
