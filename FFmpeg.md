@@ -11,8 +11,8 @@ FFmpeg is used to record and play back audio. Currently MP3 is being used but OG
 * 64
 
 ## OSes
+* Darwin (OS X)
 * Linux Variants
-* OS X
 * Windows
 
 # Commands
