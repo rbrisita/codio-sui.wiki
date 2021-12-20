@@ -56,6 +56,20 @@ ffmpeg -hide_banner -nostats -f dshow -list_devices true -i dummy
 `
 
 # Links
+### FFmpeg
+* https://github.com/FFmpeg/FFmpeg
+
+### Directory Structure
+* https://github.com/jessedp/ffmpeg-static-electron/tree/master/bin
+
+### Builds
+* https://ffbinaries.com/
+* https://github.com/eugeneware/ffmpeg-static
+* https://github.com/BtbN/FFmpeg-Builds
+* https://www.johnvansickle.com/ffmpeg/
+* https://evermeet.cx/ffmpeg/
+* https://ottverse.com/ffmpeg-builds/
+
 ### Compile
 * https://trac.ffmpeg.org/wiki/CompilationGuide
 * https://github.com/nwjs/nw.js/issues/4595
