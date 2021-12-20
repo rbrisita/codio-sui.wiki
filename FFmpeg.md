@@ -1,6 +1,19 @@
 # Usage
-
 FFmpeg is used to record and play back audio. Currently MP3 is being used but OGG and OPUS are being considered.
+
+# Targets
+## Architecture
+* x86
+* ARM
+
+## Bits
+* 32
+* 64
+
+## OSes
+* Linux Variants
+* OS X
+* Windows
 
 # Commands
 ## Record
