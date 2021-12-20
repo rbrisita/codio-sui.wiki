@@ -1,10 +1,12 @@
 # Usage
 FFmpeg is used to record and play back audio. Currently MP3 is being used but OGG and OPUS are being considered.
 
+In software systems, reproducibility is important. Relying on system package managers and users to update dependencies outside of the control of software increases variability. Upon environment detection (OS and Architecture) the software will request known versions of dependencies so that it can run locally and under the full control of the software. 
+
 # Targets
 ## Architecture
-* x86
 * ARM
+* x86
 
 ## Bits
 * 32
