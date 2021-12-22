@@ -5,12 +5,11 @@ In software systems, reproducibility is important. Relying on system package man
 
 # Targets
 ## Architecture
-* ARM
-* x86
-
-## Bits
-* 32
-* 64
+* Apple Silicon (M1)
+* ARM (ARMv7-A)
+* ARM64 (ARMv8-A)
+* ia32 (Intel)
+* x64
 
 ## OSes
 * Darwin (OS X)
@@ -69,6 +68,8 @@ ffmpeg -hide_banner -nostats -f dshow -list_devices true -i dummy
 * https://www.johnvansickle.com/ffmpeg/
 * https://evermeet.cx/ffmpeg/
 * https://ottverse.com/ffmpeg-builds/
+* https://github.com/iteufel/nwjs-ffmpeg-prebuilt
+* https://gist.github.com/antheawu/6cabec814aadb2db603ce2ddcff6c615
 
 ### Compile
 * https://trac.ffmpeg.org/wiki/CompilationGuide
@@ -77,6 +78,9 @@ ffmpeg -hide_banner -nostats -f dshow -list_devices true -i dummy
 ### Configure
 * https://github.com/FFmpeg/FFmpeg/blob/master/configure
 * https://stackoverflow.com/questions/8403229/ffmpeg-api-compiling-with-specific-formats
+
+### Darwin
+* https://osxexperts.net/
 
 ### Linux
 * https://github.com/markus-perl/ffmpeg-build-script
