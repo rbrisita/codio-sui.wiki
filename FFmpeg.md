@@ -79,7 +79,7 @@ ffmpeg -hide_banner -nostats -f dshow -list_devices true -i dummy
 * https://github.com/FFmpeg/FFmpeg/blob/master/configure
 * https://stackoverflow.com/questions/8403229/ffmpeg-api-compiling-with-specific-formats
 
-### Darwin
+### Darwin (OS X)
 * https://osxexperts.net/
 
 ### Linux
