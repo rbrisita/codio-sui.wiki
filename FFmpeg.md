@@ -91,7 +91,9 @@ ffmpeg -hide_banner -nostats -f dshow -list_devices true -i dummy
 
 ### Windows
 * https://github.com/rdp/ffmpeg-windows-build-helpers
+* https://github.com/m-ab-s/media-autobuild_suite
 * https://superuser.com/questions/1425350/how-to-compile-the-best-version-of-ffmpeg-for-windows
+* https://stackoverflow.com/questions/54750953/how-to-compile-ffmpeg-to-get-only-mp3-and-mp4-support
 
 ### Errors
 * https://askubuntu.com/questions/713624/how-do-i-get-rid-of-ffmpeg-warning-library-configuration-mismatch-message
