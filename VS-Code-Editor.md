@@ -17,4 +17,4 @@
 # Player Responsibilities
 * Close and request saving of opened modified files to start with a clean editor area.
   * Revert any unsaved files to previous state to close cleanly.
-* Execute events according to time stamps.
+* Execute events according to timestamps.
