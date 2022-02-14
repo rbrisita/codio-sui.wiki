@@ -1,3 +1,14 @@
+# Events
+* Activate (Converted to an open event)
+* Change
+* Close
+* Create
+* Delete
+* Open
+* Save
+* Selection (Cursor movement)
+* Visible Selection (Scrolling)
+
 # Recorder Responsibilities
 * Create events for any open documents in the editor area.
 * Record editor and text document events.
