@@ -1,7 +1,7 @@
 Certain POSIX Shell operations are recorded on terminals created through the Codio Side Bar. Valid operations are file and directory manipulation commands under the workspace path.
 
 # Terminology
-* **Operation** - A collection of commands with either logical ANDs (`&&`) or ORs (`||`), pipes (`|`), or output redirection (`>`, `&>`, `2>1`).
+* **Operation** - A collection of commands with either logical ANDs (`&&`) or ORs (`||`), pipes (`|`), or output redirection (`>`, `&>`, `2>1`, `>>`).
 * **Command** - A single valid command that can be executed on the Command Line Interpreter (CLI).
 * **Elements** - The parts that make up a command: subcommands, arguments, short options (`-o`), and long options (`--option`)
 
