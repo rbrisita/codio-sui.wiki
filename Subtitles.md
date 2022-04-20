@@ -17,3 +17,5 @@ Currently, [IBM's Watson Speech-To-Text](https://cloud.ibm.com/docs/speech-to-te
 ```shell
 ./convert.js <stt_file> [extension] > <output_file.extension>
 ```
+
+`convert.js` wraps [Watson_Closed_Captioning](https://github.com/DThompson55/Watson_Closed_Captioning).
