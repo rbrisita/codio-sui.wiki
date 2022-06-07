@@ -54,6 +54,8 @@ pactl list short sources
 ffmpeg -hide_banner -nostats -f dshow -list_devices true -i dummy
 `
 
+Support FFmpeg v4.4, the newest version v5+ changed it output for Windows.
+
 # Links
 ### FFmpeg
 * https://github.com/FFmpeg/FFmpeg
