@@ -1,16 +1,8 @@
 # Events
-* Activate (Converted to an open event)
-* Change
-* Close
-* Create
-* Delete
-* Open
-* Save
-* Selection (Cursor movement)
-* Visible Selection (Scrolling)
+Events can be found [here](https://github.com/rbrisita/codio-sui/wiki/Codio-Format#text-editor-and-document-events).
 
 # Recorder Responsibilities
-* Create events for any open documents in the editor area.
+* Reset (scroll to top, unfold, and ungroup) and create events for any open documents in the editor area.
 * Record editor and text document events.
 * On save of recording request saving of any modified files to ensure end state.
 
