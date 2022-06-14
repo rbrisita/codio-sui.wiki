@@ -62,7 +62,7 @@ These events include:
 1. DOCUMENT_SAVE
     * When a text document is saved.
 1. DOCUMENT_SELECTION
-    * When a text editor selection changes.
+    * When a text editor selection changes or text cursor movement.
 1. DOCUMENT_UNGROUP
     * When a text editor is ungrouped.
 1. DOCUMENT_VIEW_COLUMN
