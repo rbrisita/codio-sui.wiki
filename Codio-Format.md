@@ -90,5 +90,11 @@ Here is an example of a meta.json file:
 ## subtitles.srt
 The SRT file for the audio.mp3 file. At the moment, this is produced outside of the extension.
 
+# Compression/Decompression
+After review of all OSes: Linux, OS X, and Windows there is only one option that is natively supported by all OSes: `tar`. Zip comes in many forms on OSes and isn't supported by Manjaro on ARM laptops (only Gzip).
 
+## Process
+`tar` to archive and then Node.js' Zlib to compress and decompress. 
+
+Compression and decompression will be Brotli because of its advantages over Gzip and is supported by major browsers too.
 
