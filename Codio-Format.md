@@ -1,17 +1,78 @@
-# Codio Spec - Alpha Version
-note: this is subject to change as we progress.
+# Codio Spec
+v0.2.0
 
-A codio file is a zip of:
+A codio file is a compression of:
 
-- An audio.mp3 file.
-- A meta.json file.
-- a workspace folder.
-- A codio.json file.
+- An [audio.mp3](https://github.com/rbrisita/codio-sui/wiki/Codio-Format/_edit#audiomp3) file.
+- A [debug.json](https://github.com/rbrisita/codio-sui/wiki/Codio-Format/_edit#debugjson) file.
+- A [editor.json](https://github.com/rbrisita/codio-sui/wiki/Codio-Format/_edit#editorjson) file.
+- A [meta.json](https://github.com/rbrisita/codio-sui/wiki/Codio-Format/_edit#metajson) file.
+- A [subtitles.srt](https://github.com/rbrisita/codio-sui/wiki/Codio-Format/_edit#subtitlessrt) file.
 
-#### audio.mp3
+## audio.mp3
 The audio file is, unsuprisingly, the audio recording part of codio.
 
-#### meta.json
+## debug.json
+
+Starts and stops debugging.
+
+An array of debugging events.
+
+### Debug Events
+1. DEBUG_START
+    * When the debugger starts.
+1. DEBUG_STOP
+    * When the debugger stops.
+
+## editor.json
+
+editor.json is where the  magic happens.
+
+An array of text editor and text document events.
+
+These events include:
+* type
+    * Type of text editor or text document event.
+* path
+    * Relative file path; the file on which the action was performed.
+* time
+    * Relative time from beginning in milliseconds; when the operation should be done.
+
+### Text Editor and Document Events
+1. DOCUMENT_ACTIVE
+    * When an already opened text editor is the active editor.
+1. DOCUMENT_CHANGE
+    * Text changed in a document.
+1. DOCUMENT_CLOSE
+    * A text document closes.
+1. DOCUMENT_CREATE
+    * A text document was created.
+1. DOCUMENT_DELETE
+    * When a text document is deleted.
+1. DOCUMENT_FOLD_UP
+    * When a text editor region if folded up.
+1. DOCUMENT_FOLD_DOWN
+    * When a text editor region if folded down.
+1. DOCUMENT_GROUP
+    * When a text editor is grouped.
+1. DOCUMENT_OPEN
+    * When a text document is opened.
+1. DOCUMENT_RENAME
+    * When a text document is renamed.
+1. DOCUMENT_SAVE
+    * When a text document is saved.
+1. DOCUMENT_SELECTION
+    * When a text editor selection changes.
+1. DOCUMENT_UNGROUP
+    * When a text editor is ungrouped.
+1. DOCUMENT_VIEW_COLUMN
+    * When a text editor view column changes to or from 3.
+1. DOCUMENT_VISIBLE_RANGE
+    * Detect when a text editor scrolls or folds a region.
+1. DOCUMENT_VISIBLE
+    * Detect when a text editor groups, splits, or is dragged and dropped into another view column.
+
+## meta.json
 The meta.json file contains the following meta data about the codio:
 
 * *name*: The name of the codio recording - a string.
@@ -26,31 +87,8 @@ Here is an example of a meta.json file:
 }
 ```
 
-#### codio.json
-
-codio.json is where the  magic happens.
-
-the codio.json file includes:
-* *length*
-* *actions*
-
-actions are an array of codio actions.
-Each codio actions includes:
-* Relative file path - the file on which the action was performed - marked as *filePath*
-* Relative time from beginning in milliseconds - when the operation should be done - marked as *time*
-
-#### codio actions
-There are 5 types of codio actions:
-* textChanged - marked as text
-* selectionChanged - marked as selection
-* textEditorChanged - marked as editorChanged
-* visibleRangeChanged - marked as visible
-
-and experimental:
-* *execution* - marked as execution
+## subtitles.srt
+The SRT file for the audio.mp3 file. At the moment, this is produced outside of the extension.
 
 
 
-#### workspace folder
-
-The workspace folder is includes the files on which the codio will perform its actions.
