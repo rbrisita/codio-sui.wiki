@@ -49,10 +49,10 @@ These events include:
     * A text document was created.
 1. DOCUMENT_DELETE
     * When a text document is deleted.
-1. DOCUMENT_FOLD_UP
-    * When a text editor region if folded up.
 1. DOCUMENT_FOLD_DOWN
     * When a text editor region if folded down.
+1. DOCUMENT_FOLD_UP
+    * When a text editor region if folded up.
 1. DOCUMENT_GROUP
     * When a text editor is grouped.
 1. DOCUMENT_OPEN
