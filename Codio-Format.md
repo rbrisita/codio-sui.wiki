@@ -67,10 +67,10 @@ These events include:
     * When a text editor is ungrouped.
 1. DOCUMENT_VIEW_COLUMN
     * When a text editor view column changes to or from 3.
-1. DOCUMENT_VISIBLE_RANGE
-    * Detect when a text editor scrolls or folds a region.
 1. DOCUMENT_VISIBLE
     * Detect when a text editor groups, splits, or is dragged and dropped into another view column.
+1. DOCUMENT_VISIBLE_RANGE
+    * Detect when a text editor scrolls or folds a region.
 
 ## meta.json
 The meta.json file contains the following meta data about the codio:
